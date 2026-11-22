@@ -2835,3 +2835,37 @@ html, body {
     padding: 6px 12px;
   }
 }
+/* ═══════════════════════════════════════════ */
+/* ═══════ هماهنگ‌سازی با نسخه شخصی ═══════ */
+/* ═══════════════════════════════════════════ */
+
+/* کارت‌های درس */
+.cards { grid-template-columns: repeat(auto-fit, minmax(210px,1fr)); gap: 14px; }
+.card { padding: 16px; border-radius: 18px; }
+.card .name { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+.card .rem { font-size: 12px; margin-bottom: 10px; }
+
+/* کارت‌های آمار */
+.stats { grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap: 12px; }
+.stat { padding: 16px; border-radius: 16px; }
+.stat .label { font-size: 12px; margin-bottom: 8px; }
+.stat .value { font-size: 22px; }
+
+/* شمارش معکوس */
+.countdown { padding: 20px; }
+.countdown .big { font-size: 64px; line-height: 1.2; padding-top: 10px; }
+.countdown .lbl { font-size: 13px; margin-top: 8px; }
+
+/* فرم */
+.form-grid { padding: 18px; grid-template-columns: 1.5fr 1fr 1.2fr 1.5fr; gap: 12px; }
+input, select { padding: 12px; font-size: 14px; border-radius: 12px; }
+button { padding: 12px 20px; font-size: 14px; border-radius: 12px; }
+
+/* لاگ‌ها */
+.log-item { padding: 11px 14px; font-size: 13px; border-radius: 12px; margin-bottom: 8px; }
+.log-item .meta { font-size: 11px; margin-top: 3px; }
+
+/* تیترها */
+h1 { font-size: 26px; }
+.section-title { font-size: 16px; margin: 28px 0 12px; }
+.sub { font-size: 13px; margin-top: 6px; }
